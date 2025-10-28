@@ -14,7 +14,10 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@content-negotation/models": ["libs/models/src/index.ts"],
+      "@content-negotation/core": ["libs/backend/core/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
