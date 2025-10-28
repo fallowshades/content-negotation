@@ -31,3 +31,5 @@ npm add nestjs-pino pino-http pino-pretty uuid @nestjs/terminus lodash
 ```
 
 ####
+
+npx create-nx-workspace@latest content-negotation --package-manager=pnpm

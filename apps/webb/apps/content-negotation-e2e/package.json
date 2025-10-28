@@ -1,0 +1,10 @@
+{
+  "name": "@content-negotation/content-negotation-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@content-negotation/content-negotation"
+    ]
+  }
+}
